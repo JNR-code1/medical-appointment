@@ -1,7 +1,3 @@
-CREATE DATABASE IF NOT EXISTS medical_appointment
-  CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
-USE medical_appointment;
-
 CREATE TABLE IF NOT EXISTS admins (
   id INT NOT NULL AUTO_INCREMENT,
   username VARCHAR(50) NOT NULL,

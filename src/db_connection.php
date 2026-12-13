@@ -19,7 +19,8 @@ $conn = new mysqli(
     getenv('DB_HOST') ?: 'localhost',
     getenv('DB_USER') ?: 'root',
     getenv('DB_PASS') ?: '',
-    getenv('DB_NAME') ?: 'medical_appointment'
+    getenv('DB_NAME') ?: 'medical_appointment',
+    (int)(getenv('DB_PORT') ?: 3306)
 );
 $conn->set_charset('utf8mb4');
 

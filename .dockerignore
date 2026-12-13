@@ -1,0 +1,7 @@
+.git
+.gitignore
+.dockerignore
+medical_appointment.sql
+first.mp4
+public/assets/images/uploads
+README.md

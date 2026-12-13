@@ -1,5 +1,7 @@
 # Local database export contains sample personal records and password hashes.
 /medical_appointment.sql
+
+# Unused local video asset.
 /first.mp4
 
 # User uploaded profile images should stay local.
