@@ -1,0 +1,7 @@
+Options -Indexes
+DirectoryIndex index.php
+RewriteEngine On
+RewriteRule ^(?:src|database)(?:/|$) - [F,L,NC]
+<FilesMatch "\.(?:sql)$">
+    Require all denied
+</FilesMatch>

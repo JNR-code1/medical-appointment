@@ -1,0 +1,142 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #e3f2fd, #bbdefb);
+    background-image: url('../images/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    overflow-y: auto;
+    padding: 20px 0;
+}
+
+/* Booking Container */
+.booking-container {
+    position: relative;
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    width: 450px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+    min-height: 90vh;
+}
+
+.booking-container:hover {
+    transform: scale(1.02);
+}
+
+/* Enhanced Close Button */
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 35px;
+    height: 35px;
+    background: skyblue;
+    border: none;
+    border-radius: 50%;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.close-btn:hover {
+    background: rgb(245, 100, 100);
+    transform: scale(1.1);
+}
+
+/* Logo */
+.logo {
+    width: 90px;
+    margin-bottom: 15px;
+}
+
+/* Header */
+h1 {
+    color: #2c3e50;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Labels */
+label {
+    font-size: 14px;
+    font-weight: bold;
+    text-align: left;
+    color: #2c3e50;
+    margin-bottom: 3px;
+}
+
+/* Input Fields */
+input {
+    padding: 12px;
+    border: 1px solid #ccd1d9;
+    border-radius: 8px;
+    font-size: 14px;
+    background: #f9f9f9;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #1e88e5;
+    outline: none;
+    box-shadow: 0 0 6px rgba(30, 136, 229, 0.4);
+    background: #ffffff;
+    padding-left: 15px;
+}
+
+/* Confirm Booking Button */
+button {
+    background: linear-gradient(to right, #1e88e5, #0d47a1);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    margin-top: 12px;
+}
+
+button:hover {
+    background: linear-gradient(to right, #0d47a1, #1e88e5);
+    transform: scale(1.03);
+}
+
+/* Smooth Separator */
+hr {
+    border: 0;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #007bff, transparent);
+    margin: 30px 0;
+    border-radius: 2px;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .booking-container {
+        width: 90%;
+        padding: 2rem;
+    }
+}

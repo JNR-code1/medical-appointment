@@ -1,0 +1,33 @@
+:root {
+  --color-primary: #0878c9;
+  --color-primary-dark: #075b99;
+  --color-accent: #21a6b7;
+  --color-danger: #b42318;
+  --color-text: #203040;
+  --color-muted: #586776;
+  --color-surface: #fff;
+  --color-page: #f2f7fb;
+  --color-border: #cbd5df;
+  --font-body: Arial, sans-serif;
+  --space-1: .5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --radius: .75rem;
+  --shadow: 0 8px 24px rgb(19 48 75 / 12%);
+}
+* { box-sizing: border-box; }
+body { color: var(--color-text); font-family: var(--font-body); }
+a, button, input, select { font: inherit; }
+:focus-visible { outline: 3px solid #f4b942; outline-offset: 3px; }
+button, .button { min-height: 44px; border: 0; border-radius: .45rem; padding: .65rem 1rem; background: var(--color-primary); color: #fff; cursor: pointer; }
+button:hover, .button:hover { background: var(--color-primary-dark); }
+input, select { max-width: 100%; }
+.form-error, [role="alert"] { color: var(--color-danger); }
+.form-status { min-height: 1.5em; color: var(--color-muted); }
+@media (max-width: 640px) {
+  header { gap: .75rem; flex-wrap: wrap; padding: .75rem 1rem !important; }
+  nav { gap: .25rem !important; padding: 0 !important; justify-content: center !important; }
+  nav a { padding: .5rem !important; }
+  .login-container, .signup-container, .booking-container { width: min(100% - 2rem, 32rem) !important; height: auto !important; padding: 1.5rem !important; }
+  .profile-container, .appointments-container, .notifications-container { width: calc(100% - 2rem) !important; max-width: none !important; }
+}

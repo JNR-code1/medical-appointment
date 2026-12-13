@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Appointment Booking</title>
+    <link rel="stylesheet" href="../assets/css/app.css"> 
+    <link rel="stylesheet" href="../assets/css/common.css">
+    <link rel="stylesheet" href="../assets/css/header.css">
+    <script src="../assets/js/app.js" defer></script>
+    <script src="../assets/js/booking.js" defer></script>
+</head>
+<body>
+    <div class="booking-container">
+        <a class="close-btn" href="Homepage.html" aria-label="Return to home">&times;</a>
+        <header>
+            <img src="../assets/images/logo.png" alt="Medical Appointment Logo" class="logo">
+            <h1>Medical Appointment Website</h1>
+        </header>
+
+        <section id="booking-form">
+            <h2>Personal Details</h2>
+            <form id="booking-form" action="../api/app_db.php" method="POST">
+                <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                <label for="fullname">Fullname:</label>
+                <input type="text" id="fullname" name="full_name" placeholder="Enter your Fullname" required>
+
+                <label for="birthdate">Birth Date:</label>
+                <input type="date" id="birthdate" name="birthdate" required>
+
+                <hr>
+
+                <label for="guardian">Guardian:</label>
+                <input type="text" id="guardian" name="guardian" placeholder="Enter the Fullname of your Guardian" required>
+
+                <hr>
+
+                <h2>Appointment Details</h2>
+                <label for="appointment_date">Choose a Date:</label>
+                <input type="date" id="appointment_date" name="app_date" required>
+                
+                <label for="appointment_time">Choose a Time:</label>
+                <input type="time" id="appointment_time" name="time" required>
+
+                <label for="contact">Your Contact:</label>
+                <input type="tel" id="contact" name="contacts" placeholder="Enter your contact number" required>
+
+                <hr>
+                
+                <button type="submit">Confirm Booking</button>
+            </form>
+        </section>
+    </div>
+
+</body>
+</html>

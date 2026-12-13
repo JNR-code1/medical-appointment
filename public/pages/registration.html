@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Medical Appointment System</title>
+    <link rel="stylesheet" href="../assets/css/register.css"> 
+    <link rel="stylesheet" href="../assets/css/common.css">
+    <script src="../assets/js/auth-messages.js" defer></script>
+    <script src="../assets/js/csrf-form.js" defer></script>
+</head>
+<body>
+    <div class="signup-container">
+        <header>
+            <img src="../assets/images/logo.png" alt="Medical Appointment Logo" class="logo">
+            <h1>Create Your Account</h1>
+        </header>
+
+        <section id="signup-form">
+            <form action="../api/register_action.php" method="POST" enctype="multipart/form-data">
+                
+                <label for="full-name">Full Name</label>
+                <input type="text" name="txt_fullname" id="full-name" placeholder="Enter Full Name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" name="txt_email" id="email" placeholder="Enter Email Address" required>
+
+                <label for="contact">Contact Number</label>
+                <input type="text" name="txt_contact" id="contact" placeholder="Enter Contact Number" required pattern="[0-9]+" title="Only numbers are allowed">
+
+                <label for="password">Password</label>
+                <input type="password" name="txt_password" id="password" placeholder="Enter Password (at least 8 characters)" required minlength="8" autocomplete="new-password">
+                <p id="form-error" class="form-error" role="alert" aria-live="polite"></p>
+
+                <button type="submit" name="btn_reg">Register</button>
+            </form>
+        </section>
+
+        <footer>
+            <p>Already have an account? <a href="Login.html">Login here</a></p>
+        </footer>
+    </div>
+</body>
+</html>

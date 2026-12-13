@@ -1,0 +1,5 @@
+.site-header { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:.8rem max(1rem, calc((100% - 1200px)/2)); background:#075b99 url('../images/bg.jpg') center/cover; color:#fff; box-shadow:var(--shadow); }
+.site-logo img { display:block; width:84px; height:auto; }
+.site-header nav { display:flex; flex-wrap:wrap; gap:.5rem; }
+.site-header nav a { color:#fff; text-decoration:none; padding:.65rem .8rem; border-radius:.4rem; }
+.site-header nav a:hover, .site-header nav a[aria-current="page"] { background:rgb(255 255 255 / 20%); }

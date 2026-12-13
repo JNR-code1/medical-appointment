@@ -1,0 +1,122 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #e3f2fd, #bbdefb); /* Light blue gradient */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-image: url('../images/bg.jpg');
+}
+
+/* Signup Container */
+.signup-container {
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    width: 400px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+    padding-right: 10%;
+   
+}
+
+.signup-container:hover {
+    transform: scale(1.02); /* Slight hover effect */
+}
+
+/* Logo */
+.logo {
+    width: 90px;
+    margin-bottom: 15px;
+}
+
+/* Header */
+h1 {
+    color: #2c3e50;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Labels */
+label {
+    font-size: 14px;
+    font-weight: bold;
+    text-align: left;
+    color: #2c3e50;
+    margin-bottom: 3px;
+}
+
+/* Input Fields */
+input {
+    padding: 12px;
+    border: 1px solid #ccd1d9;
+    border-radius: 8px;
+    font-size: 14px;
+    background: #f9f9f9;
+    transition: 0.3s;
+
+
+}
+
+input:focus {
+    border-color: #1e88e5;
+    outline: none;
+    box-shadow: 0 0 6px rgba(30, 136, 229, 0.4);
+    background: #ffffff;
+    padding-left: 15px;
+
+}
+
+/* Register Button */
+button {
+    background: linear-gradient(to right, #1e88e5, #0d47a1);  /* Blue gradient */
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    margin-top: 12px;
+}
+
+button:hover {
+    background: linear-gradient(to right, #0d47a1, #1e88e5);
+    transform: scale(1.03);
+}
+
+/* Footer */
+p {
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+a {
+    color: #1e88e5;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .signup-container {
+        width: 90%;
+        padding: 2rem;
+    }
+}

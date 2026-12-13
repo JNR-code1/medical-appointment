@@ -1,0 +1,20 @@
+<?php
+require_once __DIR__ . '/../../src/api_helpers.php';
+require_user();
+require_csrf();
+if ($_SERVER['REQUEST_METHOD'] !== 'POST' || empty($_FILES['profile_pic'])) json_response(['error' => 'Choose an image to upload.'], 422);
+$file = $_FILES['profile_pic'];
+if ($file['error'] !== UPLOAD_ERR_OK || $file['size'] > 3 * 1024 * 1024) json_response(['error' => 'Image must be smaller than 3 MB.'], 422);
+$info = @getimagesize($file['tmp_name']);
+$mime = $info['mime'] ?? '';
+$extensions = ['image/jpeg' => 'jpg', 'image/png' => 'png', 'image/gif' => 'gif', 'image/webp' => 'webp'];
+if (!$info || !isset($extensions[$mime])) json_response(['error' => 'Upload a JPG, PNG, GIF, or WebP image.'], 422);
+$directory = __DIR__ . '/../assets/images/uploads';
+if (!is_dir($directory) && !mkdir($directory, 0755, true)) json_response(['error' => 'Image storage is unavailable.'], 500);
+$filename = (int)$_SESSION['user_id'] . '_' . bin2hex(random_bytes(12)) . '.' . $extensions[$mime];
+if (!move_uploaded_file($file['tmp_name'], $directory . '/' . $filename)) json_response(['error' => 'Image upload failed.'], 500);
+$path = '../assets/images/uploads/' . $filename;
+$stmt = $conn->prepare('UPDATE register SET profile_pic = ? WHERE id = ?');
+$stmt->bind_param('si', $path, $_SESSION['user_id']);
+$stmt->execute();
+json_response(['success' => true, 'filepath' => $path]);

@@ -1,0 +1,56 @@
+/* Admin Login Customization */
+body { min-height:100vh; margin:0; display:grid; place-items:center; background:url('../images/bg.jpg') center/cover no-repeat; padding:1rem; }
+.logo { width: 150px; height: auto; }
+.login-container {
+    background: white;
+    padding: 3rem;
+    border-radius: 40px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    width: 600px;
+    height: 400px;
+    gap: 20px;
+}
+
+.login-left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-right {
+    flex: 1;
+    text-align: center;
+}
+
+h1 {
+    font-weight: 600;
+    color: #023047;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+button {
+    width: 100%;
+    background: #ff6600; /* Different color to distinguish admin */
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #cc5500;
+}

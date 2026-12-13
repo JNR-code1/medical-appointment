@@ -1,0 +1,11 @@
+# Local database export contains sample personal records and password hashes.
+/medical_appointment.sql
+/first.mp4
+
+# User uploaded profile images should stay local.
+/public/assets/images/uploads/
+
+# Local editor and operating system files
+.DS_Store
+Thumbs.db
+.vscode/
